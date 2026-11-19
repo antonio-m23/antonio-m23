@@ -15,14 +15,12 @@
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
-- **Python**      ▰▰▱▱▱
-- **C**           ▰▱▱▱▱
-- **Java**        ▰▱▱▱▱
-- **C#**          ▰▱▱▱▱
+
+[![Languages](https://skillicons.dev/icons?i=py,c,java,cs&theme=dark)](https://skillicons.dev)
 
 ### ⚙️ Tools & Technologies
-- **Git**         ▰▱▱▱▱
-- **VS Code**     ▰▰▱▱▱
+
+[![Tools](https://skillicons.dev/icons?i=git,vscode,visualstudio&theme=dark)](https://skillicons.dev)
 
 
 ## 📂 Projects
