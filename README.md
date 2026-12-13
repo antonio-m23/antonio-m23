@@ -25,13 +25,21 @@
 
 ## 📂 Projects
 
-### 🧩 Sudoku Solver (C)
-Backtracking algorithm with constraint optimization (MRV heuristic) to efficiently solve Sudoku grids.  
-*Status: Completed*
-
 ### 🏠 Property Portfolio Manager (C#)
 Windows Forms desktop application for managing a real estate property portfolio, built with C# and .NET 10.    
 *Status: In Progress*
+
+### 🏙️ Pomodoro City (Java)
+JavaFX desktop application combining the Pomodoro technique with 3D city-building mechanics, transforming completed focus sessions into a growing virtual city.  
+*Status: In Progress*
+
+### 📉 Price Drop Watcher (Python)
+Data analysis and machine learning project designed to analyze historical product prices, identify trends and predict the likelihood of future price drops.  
+*Status: In Progress*
+
+### 🧩 Sudoku Solver (C)
+Backtracking algorithm with constraint optimization (MRV heuristic) to efficiently solve Sudoku grids.  
+*Status: Completed*
 
 
 ## 🚀 My Journey
